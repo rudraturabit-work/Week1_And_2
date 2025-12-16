@@ -1,0 +1,5 @@
+
+----- CHECKOUT EVENT -----
+Time: 2025-12-05 03:32:55.470550
+Customer: Rudra
+Items in cart: 1
